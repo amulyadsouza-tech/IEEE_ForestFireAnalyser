@@ -1,0 +1,87 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#0b0b0b;
+  color:white;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Dashboard Layout */
+
+.dashboard{
+  padding:20px;
+  display:grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto;
+  gap:20px;
+}
+
+/* Glass Card */
+
+.card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border-radius:12px;
+  padding:15px;
+}
+
+/* Titles */
+
+.title{
+  font-size:18px;
+  font-weight:bold;
+  margin-bottom:10px;
+  color:#ff6b3d;
+}
+
+/* Map window */
+
+.map-container{
+  height:420px;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+/* Weather */
+
+.weather-box{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+/* Sensor panel */
+
+.sensor-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.sensor{
+  background:#111;
+  padding:10px;
+  border-radius:8px;
+  text-align:center;
+  border:1px solid #222;
+}
+
+.sensor span{
+  font-size:20px;
+  color:#ff884d;
+}
+
+/* Fire Alert */
+
+.alert{
+  background:#220000;
+  border:1px solid #ff3b3b;
+  color:#ff6b6b;
+  padding:10px;
+  border-radius:8px;
+}
